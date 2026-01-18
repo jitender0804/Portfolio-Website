@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #1f242d;
+}
+
+.navbar{
+    display: flex;
+    height: 50px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 100px;
+}
+
+.left{
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.right ul{
+    list-style-type: none;
+    display: flex;
+}
+
+.right ul a{
+    text-decoration: none;
+    color: white;
+    margin-right: 25px;
+    transition: .5s;
+}
+
+.right ul a:hover,
+.right ul .active{
+    color: #7cf03d;
+}
+
+.home{
+    display: flex;
+    align-items: center;
+    height: 85vh;
+    padding: 60px 9% 0;
+    color: white;
+}
+
+.home-info h1{
+    font-size: 50px;
+}
+
+.home-info h2{
+    font-size: 30px;
+}
+
+#element{
+    color: #7cf03d;
+    transition: .5s;
+}
+
+.home-info p{
+    font-size: 16px;
+    margin: 10px 0 25px;
+}
+
+.home-info .btn-sci{
+    display: flex;
+    align-items: center;
+}
+
+.btn{
+    display: inline-block;
+    padding: 10px 30px;
+    background: #7cf03d;
+    border: 2px solid #7cf03d;
+    border-radius: 40px;
+    box-shadow: 0 0 10px #7cf03d;
+    font-size: 16px;
+    color: #1f242d;
+    font-weight: 600;
+    text-decoration: none;
+    transition: .5s;
+}
+
+.btn:hover{
+    background: transparent;
+    color: #7cf03d;
+    box-shadow: none;
+}
+
+.home-info .btn-sci .sci{
+    margin-left: 20px;
+}
+
+.home-info .btn-sci .sci a{
+    display: inline-flex;
+    padding: 8px;
+    border: 2px solid #7cf03d;
+    border-radius: 50%;
+    font-size: 20px;
+    color: #7cf03d;
+    margin: 0 8px;
+    transition: .5s;
+}
+
+.home-info .btn-sci .sci a:hover{
+    background: #7cf03d;
+    color: #1f242d;
+    box-shadow: 0 0 10px #7cf03d;
+}
+
+.home-img{
+    height: 30vw;
+    width: 30vw;
+    border: 1px solid white;
+    border-radius: 50%;
+    margin-left: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 10px #7cf03d;
+}
+
+.home-img:hover{
+    box-shadow: 0 0 30px #7cf03d;
+}
+
+.home-img img{
+    height: 30vw;
+    width: 30vw;
+}
+   
